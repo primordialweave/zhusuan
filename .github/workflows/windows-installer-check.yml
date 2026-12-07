@@ -85,7 +85,7 @@ jobs:
           git fetch --no-tags origin '+refs/heads/main:refs/remotes/origin/main' "$TEST_RECIPE_REF"
           git merge-base --is-ancestor "$TEST_RECIPE_REF" origin/main
           git show "${TEST_RECIPE_REF}:scripts/windows-installer-smoke.ps1" > scripts/windows-installer-smoke.ps1
-      - uses: actions/setup-node@v7.1.0
+      - uses: actions/setup-node@v7.2.0
         if: inputs.reuse_installer_run == ''
         with:
           node-version: '24.15.0'
